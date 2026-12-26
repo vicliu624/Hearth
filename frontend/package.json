@@ -10,7 +10,7 @@
   "dependencies": {
     "animal-island-ui": "2.0.0",
     "classnames": "2.5.1",
-    "html-react-parser": "^5.2.0",
+    "html-react-parser": "^6.1.13",
     "naive-icons": "^1.0.0",
     "react": "19.3.0",
     "react-dom": "19.3.0"
