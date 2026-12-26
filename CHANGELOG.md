@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.4 — 2026-12-26
+
+### Security
+
+- Update pinned `opentelemetry-api` from 1.45.0 to 1.45.2 (PR #6), addressing unbounded tracestate parsing and quadratic-time traceparent parsing denial of service advisories.
+- Update Vite from 8.3.3 to 8.3.7 (PR #7), addressing remote code execution in network-exposed development servers. Rebuild the bundled frontend using the patched toolchain.
+- Update `html-react-parser` from 5.2.17 to 6.1.13 and its DOM dependency chain, including `domutils` 4.1.2 (PR #8), addressing nested-feed resource multiplication and quadratic-time DOM traversal.
+- Existing Python environments should update using the new `requirements-lock.txt`. Frontend source builds require Node.js 20.19 or newer (or a supported newer Node.js release). No configuration or data migration is required.
+
 ## 0.3.3 — 2026-10-21
 
 ### Security
